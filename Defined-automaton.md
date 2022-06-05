@@ -1,0 +1,3 @@
+# Automaton
+The environment in a particular time has a defined state, as the evolution runs in a discrete time. As a result, for each individual cell we have defined set of conditions. Because of that, the organisms act like a defined automata, because there are defined possible states of them, and for each condition, certain state will be entered. So each organism is a Turing machine which have defined program and set of rules and instructions.  
+In the start of each step, automata is in initial state, after which it proceeds to another in some defined order. For each condition and situation, there is only one possible state.
